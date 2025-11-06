@@ -1,0 +1,169 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8"/>
+<title>Multimedia Page</title>
+<meta name="description" content="This site is about some animals I like">
+<link href="styles.css" rel="stylesheet" type="text/css">
+</head>
+
+<body>
+<div class="pagebox">
+<header>
+<h1>ANIMALS OF INTEREST<h1>
+</header>
+
+<nav>
+<div class="topnav">
+<a class="current" href="index.html">Home</a>
+<a href="#">Content</a>
+<a href="#">About Us</a>
+</div>
+</nav>
+
+<article>
+<section>
+<h2>Capybara</h2>
+<p>
+<img class="smallpic" src="images/capybara.jpg" alt="Picture of a capybara">
+Capybaras are the largest rodent in the world and are native to South America. They can be found in at least ten countries there. Renowned for their friendly nature, 
+they are often spotted with diverse companions including birds, monkeys, and crocodiles. Capybaras are closely related to guinea pigs and the Patagonian mara, 
+and are also semi-aquatic. An adult can eat up to eight pounds of grass a day. They live in groups of 10-40 depending on the season which allows them more safety from predators like jaguars and anacondas.</p>
+<hr/>
+</section>
+
+<section>
+<h2>Shoebill</h2>
+<p>
+<img class="smallpic" src="images/shoebill.jpg" alt="Picture of a shoebill">
+Shoebill storks are an East African wading bird from areas such as Sudan, Uganda, and Zambia. It is more like a heron than stork. Their name is derived from the shoe-like shape of their bill. With an eight foot wingspan and standing taller than a mailbox, this is one intimidating bird. The shoebill is a slow-moving stealth hunter, though 
+quick to catch prey like lizards, turtles, tilapia, catfish, and even small birds, swallowing them whole. Urohidrosis allows them to cool in hot temperatures. Younglings mature to independence after one month of parental care, 
+though a number of them don't survive due to siblicide-a kind of natural selection among animals. Shoebills are known for their loud bill vibration and the sound has been likened to a machine gun.
+</p>
+<hr/>
+</section>
+
+<section>
+<h2>Wombat</h2>
+<p>
+<img class="smallpic" src="images/wombat.jpg" alt="Picture of a wombat">
+Wombats are a marsupial native to Australia. These nocturnal herbivores can run up to 25 miles per hour when in danger and sleep about 16 hours per day. They are known for their stocky, muscular stature and ability to poop in cubed shapes. 
+They can also block burrow entrances and even harm predators using the powerful cartilage armoring their rear ends. The wombat is considered to be one of Australia's most iconic creatures and has three subspecies.</p>
+<hr/>
+</section>
+
+<section>
+<h2>Sun Bear</h2>
+<p>
+<img class="smallpic" src="images/sunbear.jpg" alt="Picture of a sunbear">
+Sun bears are the smallest type of bear and native to Southeast Asia, specifically Vietnam, Cambodia, Thailand, Malaysia, and Indonesia. The name comes from the golden patch of fur on their chests said to resemble the rising sun. 
+They are reclusive and prefer to be in trees than on the ground. Long tongues and impressive claws make collecting honey and insects easy. Sun bears also eat lizards, berries, and leaves. Due to their size, they can also move faster than larger bears. 
+The wild population is considered vulnerable, though it is difficult to track the number as they are often hiding among branches.</p>
+<hr/>
+</section>
+
+<section>
+<h2>Sound</h2>
+<audio controls>
+<source src="audio/sound1.mp3" type="audio/mpeg">
+Your browser does not support the audio element.
+</audio>
+<p>Nature can be downloaded free at pixabay.com</p>
+<hr/>
+</section>
+
+<section id="slideshow">
+<h2>Slideshow</h2>
+<div class="slideshow-container">
+
+<div class="mySlides fade">
+  <div class="numbertext">1 / 4</div>
+  <img src="images/capybara2.jpg" style="width:100%">
+  <div class="text">Capybara family resting</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">2 / 4</div>
+  <img src="images/wombat2.jpg" style="width:100%">
+  <div class="text">Wombats eating grass</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">3 / 4</div>
+  <img src="images/shoebill2.jpg" style="width:100%">
+  <div class="text">Shoebill staring</div>
+</div>
+
+<div class="mySlides fade">
+  <div class="numbertext">4 / 4</div>
+  <img src="images/sunbear2.jpg" style="width:100%">
+  <div class="text">Sun bear sleeping</div>
+</div>
+
+
+<a class="prev" onclick="plusSlides(-1)">❮</a>
+<a class="next" onclick="plusSlides(1)">❯</a>
+
+
+</div>
+<br>
+
+<div style="text-align:center">
+  <span class="dot" onclick="currentSlide(1)"></span> 
+  <span class="dot" onclick="currentSlide(2)"></span> 
+  <span class="dot" onclick="currentSlide(3)"></span> 
+  <span class="dot" onclick="currentSlide(4)"></span> 
+</div>
+<hr/>
+</section>
+
+<section>
+<h2>Calming Nature Video</h2>
+<div class="video_container">
+<iframe src="https://www.youtube.com/embed/uasX5sf5aV4?si=SXsEts83dPZcPMa4" ></iframe>
+
+</div>
+<hr/>
+</section>
+</article>
+
+<footer>
+<p>This page was created by Faythe Lindsey &copy; 2025</p>
+</footer>
+</div>
+
+<script>
+let slideIndex = 1;
+showSlides(slideIndex);
+
+function plusSlides(n) {
+  showSlides(slideIndex += n);
+}
+
+function currentSlide(n) {
+  showSlides(slideIndex = n);
+}
+
+function showSlides(n) {
+  let i;
+  let slides = document.getElementsByClassName("mySlides");
+  let dots = document.getElementsByClassName("dot");
+  if (n > slides.length) {slideIndex = 1}    
+  if (n < 1) {slideIndex = slides.length}
+  for (i = 0; i < slides.length; i++) {
+    slides[i].style.display = "none";  
+  }
+  for (i = 0; i < dots.length; i++) {
+    dots[i].className = dots[i].className.replace(" active", "");
+  }
+  slides[slideIndex-1].style.display = "block";  
+  dots[slideIndex-1].className += " active";
+}
+</script>
+
+</body>
+</html>
+
+
+
+
